@@ -1,0 +1,27 @@
+{
+ "environment": {
+  "python": "3.12.3",
+  "numpy": "2.5.4",
+  "platform": "Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39",
+  "cpu_count": 1
+ },
+ "bonds": 200000,
+ "cash_flows": 10936013,
+ "ticks": 10,
+ "seed": 7,
+ "compile_s": 40.5814,
+ "compile_us_per_bond": 202.9,
+ "pack_s": 1.0713,
+ "reprice_p50_ms": 168.653,
+ "reprice_p95_ms": 183.314,
+ "reprice_p99_ms": 184.786,
+ "reprice_prices_per_s": 1185865,
+ "scalar_loop_s": 0.7192,
+ "speedup_vs_scalar": 4.3,
+ "max_abs_batch_vs_scalar": 2.9061197892588098e-12,
+ "implied_yield_batch_s": 2.9351,
+ "implied_yield_scalar_s_extrapolated": 5.338,
+ "implied_yield_converged": 200000,
+ "implied_yield_max_roundtrip_err": 2.528532938583794e-14,
+ "peak_rss_mb": 2100
+}

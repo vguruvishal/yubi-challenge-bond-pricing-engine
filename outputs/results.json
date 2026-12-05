@@ -1,0 +1,172 @@
+{
+ "results": {
+  "bonds": [
+   {
+    "accrued": 1.163611111,
+    "clean_price": 101.25,
+    "convexity": 39.0574834,
+    "curve_clean_price": 99.82128831,
+    "dirty_price": 102.413611111,
+    "dv01": 0.057322837,
+    "flows_remaining": 15,
+    "id": "IN-GSEC-7.10-2034",
+    "macaulay": 5.7896724,
+    "modified_duration": 5.5971893,
+    "next_coupon": "2027-04-08",
+    "status": "ok",
+    "yield_pct": 6.8778495,
+    "z_spread_bps": -24.2969
+   },
+   {
+    "accrued": 2.245923913,
+    "clean_price": 100.4,
+    "convexity": 18.267017,
+    "curve_clean_price": 101.02814062,
+    "dirty_price": 102.645923913,
+    "dv01": 0.039385511,
+    "flows_remaining": 10,
+    "id": "SDL-7.25-2031",
+    "macaulay": 3.9740907,
+    "modified_duration": 3.8370263,
+    "next_coupon": "2027-02-15",
+    "status": "ok",
+    "yield_pct": 7.1443066,
+    "z_spread_bps": 15.35018
+   },
+   {
+    "accrued": 7.983561644,
+    "clean_price": 100.6,
+    "convexity": 4.9390619,
+    "curve_clean_price": 104.779211128,
+    "dirty_price": 108.583561644,
+    "dv01": 0.018930782,
+    "flows_remaining": 3,
+    "id": "NCD-ANNUAL-9.40-2029",
+    "macaulay": 1.9014514,
+    "modified_duration": 1.7434298,
+    "next_coupon": "2027-01-31",
+    "status": "ok",
+    "yield_pct": 9.0638338,
+    "z_spread_bps": 198.08795
+   },
+   {
+    "accrued": 1.662222222,
+    "clean_price": 99.1,
+    "convexity": 1.8137052,
+    "curve_clean_price": 102.820319509,
+    "dirty_price": 100.762222222,
+    "dv01": 0.012153387,
+    "flows_remaining": 6,
+    "id": "CORP-QTR-8.80-2028",
+    "macaulay": 1.2352517,
+    "modified_duration": 1.2061452,
+    "next_coupon": "2026-12-31",
+    "status": "ok",
+    "yield_pct": 9.6527221,
+    "z_spread_bps": 293.36057
+   },
+   {
+    "accrued": 0.0,
+    "clean_price": 96.4,
+    "convexity": 0.6875165,
+    "curve_clean_price": 96.717414453,
+    "dirty_price": 96.4,
+    "dv01": 0.004676801,
+    "flows_remaining": 1,
+    "id": "TBILL-ZERO-2027",
+    "macaulay": 0.5205479,
+    "modified_duration": 0.4851454,
+    "next_coupon": "2027-06-15",
+    "status": "ok",
+    "yield_pct": 7.2973154,
+    "z_spread_bps": 63.15023
+   },
+   {
+    "accrued": 0.7875,
+    "clean_price": 100.3,
+    "convexity": 1.3374549,
+    "curve_clean_price": 104.376188336,
+    "dirty_price": 101.0875,
+    "dv01": 0.011045977,
+    "flows_remaining": 15,
+    "id": "NCD-MONTHLY-10.50-2028",
+    "macaulay": 1.1020277,
+    "modified_duration": 1.0927145,
+    "next_coupon": "2026-12-10",
+    "status": "ok",
+    "yield_pct": 10.2276436,
+    "z_spread_bps": 357.50703
+   },
+   {
+    "accrued": 4.665753425,
+    "clean_price": 92.5,
+    "convexity": 151.312245,
+    "curve_clean_price": 90.402236506,
+    "dirty_price": 97.165753425,
+    "dv01": 0.096787458,
+    "flows_remaining": 20,
+    "id": "LONG-ISDA-6.50-2046",
+    "macaulay": 10.6811247,
+    "modified_duration": 9.961067,
+    "next_coupon": "2027-03-20",
+    "status": "ok",
+    "yield_pct": 7.228721,
+    "z_spread_bps": -20.64825
+   },
+   {
+    "accrued": 1.043478261,
+    "clean_price": 100.0,
+    "convexity": 20.6840452,
+    "curve_clean_price": 104.191394284,
+    "dirty_price": 101.043478261,
+    "dv01": 0.04124626,
+    "flows_remaining": 11,
+    "id": "STUB-FIRST-8.00-2032",
+    "macaulay": 4.2453335,
+    "modified_duration": 4.0820309,
+    "next_coupon": "2027-01-15",
+    "status": "ok",
+    "yield_pct": 8.0010439,
+    "z_spread_bps": 95.48085
+   },
+   {
+    "accrued": 0.038888889,
+    "clean_price": 66.0,
+    "convexity": 83.2135793,
+    "curve_clean_price": 63.231230063,
+    "dirty_price": 66.038888889,
+    "dv01": 0.056402398,
+    "flows_remaining": 20,
+    "id": "DEEP-DISC-2.00-2036",
+    "macaulay": 8.8282379,
+    "modified_duration": 8.5407854,
+    "next_coupon": "2027-05-31",
+    "status": "ok",
+    "yield_pct": 6.7312911,
+    "z_spread_bps": -48.61595
+   },
+   {
+    "error": "MATURED-EDGE-CASE: matured (final payment 2026-12-01 <= 2026-12-07)",
+    "id": "MATURED-EDGE-CASE",
+    "status": "error"
+   }
+  ],
+  "demand": {
+   "ci95": [
+    -2.998616,
+    -0.909861
+   ],
+   "classification": "indeterminate",
+   "elasticity": -1.954238,
+   "n": 14,
+   "r_squared": 0.58074,
+   "revenue_change_for_minus_1pct_price": 0.00963655,
+   "revenue_change_for_minus_1pct_price_ci95": [
+    0.02028986,
+    -0.00090552
+   ]
+  },
+  "valuation_date": "2026-12-07"
+ },
+ "sha256": "88ec4f7b7d93b9ec45b13d361f716fed69a432faeaa87c4d35427bc17cfe06ed"
+}

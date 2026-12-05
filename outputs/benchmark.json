@@ -1,0 +1,26 @@
+{
+ "environment": {
+  "python": "3.15.2",
+  "numpy": "2.5.4",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpu_count": 16
+ },
+ "bonds": 20000,
+ "cash_flows": 1096364,
+ "ticks": 30,
+ "seed": 7,
+ "compile_s": 3.091,
+ "compile_us_per_bond": 154.6,
+ "pack_s": 0.1021,
+ "reprice_p50_ms": 29.236,
+ "reprice_p95_ms": 29.816,
+ "reprice_p99_ms": 29.848,
+ "reprice_prices_per_s": 684082,
+ "scalar_loop_s": 0.0754,
+ "speedup_vs_scalar": 2.6,
+ "max_abs_batch_vs_scalar": 1.5774048733874224e-12,
+ "implied_yield_batch_s": 0.4242,
+ "implied_yield_scalar_s_extrapolated": 0.648,
+ "implied_yield_converged": 20000,
+ "implied_yield_max_roundtrip_err": 2.4980018054066022e-14
+}

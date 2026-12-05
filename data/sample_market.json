@@ -1,0 +1,198 @@
+{
+ "valuation_date": "2026-12-07",
+ "holidays": [
+  "2026-12-25",
+  "2027-01-15",
+  "2027-01-26",
+  "2027-03-29"
+ ],
+ "curve": {
+  "tenors": [
+   0.25,
+   0.5,
+   1,
+   2,
+   3,
+   5,
+   7,
+   10,
+   15,
+   30
+  ],
+  "zeros": [
+   0.063,
+   0.064,
+   0.0655,
+   0.0668,
+   0.0675,
+   0.069,
+   0.0702,
+   0.0712,
+   0.0722,
+   0.073
+  ]
+ },
+ "bonds": [
+  {
+   "id": "IN-GSEC-7.10-2034",
+   "issue": "2024-04-08",
+   "maturity": "2034-04-08",
+   "coupon": 0.071,
+   "freq": 2,
+   "dc": "30/360",
+   "bdc": "FOLLOWING",
+   "clean_price": 101.25
+  },
+  {
+   "id": "SDL-7.25-2031",
+   "issue": "2024-08-15",
+   "maturity": "2031-08-15",
+   "coupon": 0.0725,
+   "freq": 2,
+   "dc": "ACT/ACT ICMA",
+   "bdc": "FOLLOWING",
+   "clean_price": 100.4
+  },
+  {
+   "id": "NCD-ANNUAL-9.40-2029",
+   "issue": "2025-01-31",
+   "maturity": "2029-01-31",
+   "coupon": 0.094,
+   "freq": 1,
+   "dc": "ACT/365F",
+   "bdc": "MODIFIED_FOLLOWING",
+   "eom": true,
+   "clean_price": 100.6
+  },
+  {
+   "id": "CORP-QTR-8.80-2028",
+   "issue": "2025-03-31",
+   "maturity": "2028-03-31",
+   "coupon": 0.088,
+   "freq": 4,
+   "dc": "ACT/360",
+   "bdc": "MODIFIED_FOLLOWING",
+   "eom": true,
+   "clean_price": 99.1
+  },
+  {
+   "id": "TBILL-ZERO-2027",
+   "issue": "2026-06-15",
+   "maturity": "2027-06-15",
+   "coupon": 0.0,
+   "freq": 0,
+   "dc": "ACT/365F",
+   "bdc": "FOLLOWING",
+   "clean_price": 96.4
+  },
+  {
+   "id": "NCD-MONTHLY-10.50-2028",
+   "issue": "2026-02-10",
+   "maturity": "2028-02-10",
+   "coupon": 0.105,
+   "freq": 12,
+   "dc": "30E/360",
+   "bdc": "FOLLOWING",
+   "clean_price": 100.3
+  },
+  {
+   "id": "LONG-ISDA-6.50-2046",
+   "issue": "2016-03-20",
+   "maturity": "2046-03-20",
+   "coupon": 0.065,
+   "freq": 1,
+   "dc": "ACT/ACT ISDA",
+   "bdc": "FOLLOWING",
+   "clean_price": 92.5
+  },
+  {
+   "id": "STUB-FIRST-8.00-2032",
+   "issue": "2026-10-20",
+   "maturity": "2032-01-15",
+   "coupon": 0.08,
+   "freq": 2,
+   "dc": "ACT/ACT ICMA",
+   "bdc": "FOLLOWING",
+   "clean_price": 100.0
+  },
+  {
+   "id": "DEEP-DISC-2.00-2036",
+   "issue": "2021-11-30",
+   "maturity": "2036-11-30",
+   "coupon": 0.02,
+   "freq": 2,
+   "dc": "30/360",
+   "bdc": "FOLLOWING",
+   "eom": true,
+   "clean_price": 66.0
+  },
+  {
+   "id": "MATURED-EDGE-CASE",
+   "issue": "2020-01-01",
+   "maturity": "2026-12-01",
+   "coupon": 0.05,
+   "freq": 2,
+   "dc": "30/360",
+   "bdc": "FOLLOWING",
+   "clean_price": 100.0
+  }
+ ],
+ "demand_observations": [
+  {
+   "price": 96.0,
+   "quantity": 55.6
+  },
+  {
+   "price": 96.55,
+   "quantity": 53.09
+  },
+  {
+   "price": 97.1,
+   "quantity": 55.45
+  },
+  {
+   "price": 97.65,
+   "quantity": 52.36
+  },
+  {
+   "price": 98.2,
+   "quantity": 48.0
+  },
+  {
+   "price": 98.75,
+   "quantity": 53.92
+  },
+  {
+   "price": 99.3,
+   "quantity": 51.56
+  },
+  {
+   "price": 99.85,
+   "quantity": 52.41
+  },
+  {
+   "price": 100.4,
+   "quantity": 50.97
+  },
+  {
+   "price": 100.95,
+   "quantity": 46.73
+  },
+  {
+   "price": 101.5,
+   "quantity": 51.32
+  },
+  {
+   "price": 102.05,
+   "quantity": 49.66
+  },
+  {
+   "price": 102.6,
+   "quantity": 47.58
+  },
+  {
+   "price": 103.15,
+   "quantity": 46.62
+  }
+ ]
+}
