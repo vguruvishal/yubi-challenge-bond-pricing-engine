@@ -6,8 +6,6 @@
 - **GitHub Repository Link:** https://github.com/vguruvishal/yubi-challenge-bond-pricing-engine
 - **Target Commit Hash:** c9554ac
 
-> Check the headings below against the official submission template and rename or reorder if it differs.
-
 ## 1. Problem Definition
 
 Price fixed-income instruments deterministically and at high throughput from term sheets and market data. The
