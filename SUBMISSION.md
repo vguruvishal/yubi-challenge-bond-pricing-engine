@@ -1,9 +1,9 @@
 # Problem 1 – High-Precision Bond Pricing Engine
 
-- **Candidate Name:** `<fill in>`
-- **Institution:** `<fill in>`
-- **Roll Number:** `<fill in>`
-- **GitHub Repository Link:** `<fill in>`
+- **Candidate Name:** VANGANURU GURU VISHAL
+- **Institution:** VELLORE INSTITUTE OF TECHNOLOGY - AP
+- **Roll Number:** 23BCE9047
+- **GitHub Repository Link:** https://github.com/vguruvishal/yubi-challenge-bond-pricing-engine
 - **Target Commit Hash:** `<fill in after your final commit>`
 
 > Check the headings below against the official submission template and rename or reorder if it differs.
